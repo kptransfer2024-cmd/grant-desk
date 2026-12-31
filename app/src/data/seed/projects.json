@@ -1,0 +1,77 @@
+[
+  {
+    "id": "PP",
+    "name": "Paper Prisons Initiative",
+    "status": "existing research initiative",
+    "themes": [
+      "criminal justice reform",
+      "record relief",
+      "economic mobility",
+      "access to justice",
+      "research"
+    ],
+    "summary": "Measures gaps between eligibility for relief and receipt; publishes research and public tools.",
+    "source_ids": [
+      "P",
+      "METHOD"
+    ]
+  },
+  {
+    "id": "DJ",
+    "name": "Digital Juneteenth",
+    "status": "existing research initiative; future evaluation planned",
+    "themes": [
+      "record clearance",
+      "notification",
+      "government capacity",
+      "public service delivery",
+      "economic mobility",
+      "RCT",
+      "AI capacity"
+    ],
+    "summary": "Study how notification and support can help people make practical use of automated record relief.",
+    "source_ids": [
+      "DJ-NEWS",
+      "J",
+      "RCT"
+    ]
+  },
+  {
+    "id": "TB",
+    "name": "Tech Bono",
+    "status": "existing initiative; individual commitments require verification",
+    "themes": [
+      "civic technology",
+      "public interest technology",
+      "nonprofit capacity",
+      "education",
+      "service learning",
+      "AI capacity",
+      "project coordination"
+    ],
+    "summary": "Build durable pathways for technology and data science service, including institutional support.",
+    "source_ids": [
+      "T",
+      "C",
+      "LAW-RJA"
+    ]
+  },
+  {
+    "id": "RJA",
+    "name": "RJA Data Tool",
+    "status": "public tool; proposed additional work requires approval",
+    "themes": [
+      "racial equity",
+      "access to justice",
+      "public data",
+      "legal technology",
+      "accessibility",
+      "AI capacity"
+    ],
+    "summary": "Public data tool and related access-to-justice research. Consult latest data limitations.",
+    "source_ids": [
+      "V",
+      "LAW-RJA"
+    ]
+  }
+]

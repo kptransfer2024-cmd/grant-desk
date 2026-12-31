@@ -1,0 +1,72 @@
+[
+  {
+    "id": "W1",
+    "name": "Colleen LinkedIn",
+    "source_ids": [
+      "PROFILE",
+      "L",
+      "DJ-POST",
+      "R",
+      "D"
+    ],
+    "method": "authorized export or manual URL/paste; permissible official API if granted",
+    "cadence": "weekly review",
+    "purpose": "project updates, new leads",
+    "implemented": false
+  },
+  {
+    "id": "W2",
+    "name": "Colleen Substack",
+    "source_ids": [
+      "SS"
+    ],
+    "method": "public RSS/email export if accessible and authorized; confirm exact feed",
+    "cadence": "weekly",
+    "purpose": "project posts",
+    "implemented": false
+  },
+  {
+    "id": "W3",
+    "name": "Paper Prisons news and data",
+    "source_ids": [
+      "NEWS",
+      "DJ-FEED",
+      "V",
+      "P"
+    ],
+    "method": "public pages / feed when supported",
+    "cadence": "weekly",
+    "purpose": "new evidence and changing data caveats",
+    "implemented": false
+  },
+  {
+    "id": "W4",
+    "name": "Funder pages",
+    "source_ids": [
+      "F",
+      "B",
+      "Y",
+      "OAI",
+      "OAI-FAQ",
+      "BM-ABOUT",
+      "SFF-CALL"
+    ],
+    "method": "public funder notices or newsletters",
+    "cadence": "weekly; closer to confirmed deadlines",
+    "purpose": "new rounds and requirements",
+    "implemented": false
+  },
+  {
+    "id": "W5",
+    "name": "Berkeley course and research updates",
+    "source_ids": [
+      "C",
+      "C104",
+      "RCT"
+    ],
+    "method": "public page review",
+    "cadence": "monthly",
+    "purpose": "changes to research plans and project teaching",
+    "implemented": false
+  }
+]

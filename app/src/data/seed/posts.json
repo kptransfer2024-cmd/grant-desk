@@ -1,0 +1,75 @@
+[
+  {
+    "id": "POST1",
+    "canonical_group": "G-techbono-essay",
+    "topic": "Tech Bono institutional model",
+    "author": "Colleen Chien",
+    "source_ids": [
+      "T",
+      "L"
+    ],
+    "published_on": "2025-12-18",
+    "variant_dates": {
+      "T": "2025-12-18",
+      "L": "2025-12-19"
+    },
+    "evidence_ids": [
+      "K1"
+    ],
+    "status": "public_summary",
+    "use": "mission and framing"
+  },
+  {
+    "id": "POST2",
+    "canonical_group": "G-DJ-partnership",
+    "topic": "Digital Juneteenth Santa Clara partnership",
+    "author": "Colleen Chien",
+    "source_ids": [
+      "DJ-NEWS",
+      "DJ-POST"
+    ],
+    "published_on": "2026-01-12",
+    "variant_dates": {
+      "DJ-NEWS": "2026-01-12",
+      "DJ-POST": null
+    },
+    "evidence_ids": [
+      "K32",
+      "K35"
+    ],
+    "status": "public_summary",
+    "use": "partnership context and planned research"
+  },
+  {
+    "id": "POST3",
+    "canonical_group": "R",
+    "topic": "PBS San Diego RJA coverage",
+    "author": "Colleen Chien",
+    "source_ids": [
+      "R"
+    ],
+    "published_on": null,
+    "variant_dates": {},
+    "evidence_ids": [
+      "K23"
+    ],
+    "status": "public_summary",
+    "use": "communication example"
+  },
+  {
+    "id": "POST4",
+    "canonical_group": "D",
+    "topic": "Storytelling and criminal-record barriers",
+    "author": "Colleen Chien",
+    "source_ids": [
+      "D"
+    ],
+    "published_on": null,
+    "variant_dates": {},
+    "evidence_ids": [
+      "K24"
+    ],
+    "status": "public_summary",
+    "use": "mission context"
+  }
+]

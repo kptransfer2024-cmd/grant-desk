@@ -1,0 +1,360 @@
+[
+  {
+    "id": "O01",
+    "title": "Frontier for All",
+    "track": "Individual Fellowship",
+    "kind": "fellowship",
+    "source_ids": [
+      "OAI",
+      "OAI-FAQ"
+    ],
+    "classification": "open",
+    "applicant_type": "individual engineer",
+    "application_access": "public application",
+    "deadline": "2027-01-06T23:59:00-08:00",
+    "deadline_precision": "timestamp",
+    "eligibility": "candidate not assessed",
+    "fit": "potential adjacent fit",
+    "project_ids": [
+      "TB"
+    ],
+    "evidence_ids": [
+      "K1"
+    ],
+    "effort": "application effort medium, estimated; two-year full-time commitment",
+    "recommendation": "verify_individual",
+    "next_action": "Identify an eligible consenting candidate only if relevant. Do not use this form for an institutional grant.",
+    "missing_information": [
+      "candidate",
+      "work authorization",
+      "host match",
+      "experience"
+    ],
+    "questions": [
+      "Is there a specific engineer interested in this fellowship?",
+      "Does the candidate meet the experience and full-time requirements?",
+      "Is the institutional goal instead to host a Fellow?"
+    ],
+    "reason": "Individual fellows need relevant experience (at least two years per program announcement) and a host match. January 6 at 11:59 pm PST is the individual deadline.",
+    "funding_amount_usd": null,
+    "individual_award_amount_usd": null,
+    "workflow_status": "discovered",
+    "owner": null,
+    "follow_up_date": null,
+    "checked_on": "2026-12-30",
+    "visibility": "public",
+    "decision_is_proposed": true
+  },
+  {
+    "id": "O02",
+    "title": "Frontier for All",
+    "track": "Future nonprofit host",
+    "kind": "host_interest",
+    "source_ids": [
+      "OAI",
+      "OAI-FAQ"
+    ],
+    "classification": "interest_form",
+    "applicant_type": "nonprofit or local equivalent",
+    "application_access": "future host interest form",
+    "deadline": null,
+    "deadline_precision": "unknown",
+    "eligibility": "entity and host readiness unverified",
+    "fit": "potential strong fit for existing technical team",
+    "project_ids": [
+      "TB",
+      "RJA",
+      "DJ"
+    ],
+    "evidence_ids": [
+      "K1",
+      "K12",
+      "K36"
+    ],
+    "effort": "low for initial inquiry; staffing commitment substantial",
+    "recommendation": "explore_contact",
+    "next_action": "Verify eligible applicant organization and intended AI engineering supervision before preparing a host-interest brief.",
+    "missing_information": [
+      "host legal entity",
+      "current technical team",
+      "supervision capacity",
+      "future cohort timing"
+    ],
+    "questions": [
+      "Which entity could host an embedded engineer?",
+      "Who would supervise the engineer and define their work?",
+      "Which existing service or tool would benefit?"
+    ],
+    "reason": "First cohort hosts were invited; official FAQ supports future host interest. Do not borrow the individual deadline.",
+    "funding_amount_usd": null,
+    "individual_award_amount_usd": null,
+    "workflow_status": "discovered",
+    "owner": null,
+    "follow_up_date": null,
+    "checked_on": "2026-12-30",
+    "visibility": "public",
+    "decision_is_proposed": true
+  },
+  {
+    "id": "O03",
+    "title": "Frontier for All",
+    "track": "Technical Enablement Grants",
+    "kind": "grant",
+    "source_ids": [
+      "OAI"
+    ],
+    "classification": "monitor",
+    "applicant_type": "nonprofit organization",
+    "application_access": "initially linked to selected host organizations",
+    "deadline": null,
+    "deadline_precision": "unknown",
+    "eligibility": "institutional eligibility unknown",
+    "fit": "potential capacity-building fit",
+    "project_ids": [
+      "TB",
+      "DJ",
+      "RJA"
+    ],
+    "evidence_ids": [
+      "K1",
+      "K32",
+      "K36"
+    ],
+    "effort": "unknown until requirements published",
+    "recommendation": "monitor",
+    "next_action": "Track expanded grant access or discuss via the future host route.",
+    "missing_information": [
+      "standalone grant window",
+      "eligible entity",
+      "specific grant size",
+      "cost coverage"
+    ],
+    "questions": [
+      "What capacity gap would flexible support address?",
+      "Would the team pursue a host arrangement?",
+      "What existing support overlaps with this work?"
+    ],
+    "reason": "$100m refers to the whole initiative, not an individual award. A standalone public application deadline was not established.",
+    "funding_amount_usd": null,
+    "individual_award_amount_usd": null,
+    "workflow_status": "discovered",
+    "owner": null,
+    "follow_up_date": null,
+    "checked_on": "2026-12-30",
+    "visibility": "public",
+    "decision_is_proposed": true,
+    "program_commitment": {
+      "amount_usd": 100000000,
+      "scope": "Frontier for All total initiative; separate support tracks",
+      "source_id": "OAI"
+    }
+  },
+  {
+    "id": "O04",
+    "title": "Blue Meridian Partners",
+    "track": "A Season for Faith",
+    "kind": "funder_signal",
+    "source_ids": [
+      "BM-LETTER",
+      "BM-ABOUT"
+    ],
+    "classification": "funder_signal",
+    "applicant_type": "unknown",
+    "application_access": "no application route established",
+    "deadline": null,
+    "deadline_precision": "unknown",
+    "eligibility": "unknown",
+    "fit": "potential economic mobility alignment; scale evidence gap",
+    "project_ids": [
+      "DJ",
+      "PP"
+    ],
+    "evidence_ids": [
+      "K10",
+      "K13b",
+      "K33",
+      "K34"
+    ],
+    "effort": "research or introduction low; full proposal unknown",
+    "recommendation": "research",
+    "next_action": "Review relevant investment priorities and determine whether an introduction is appropriate.",
+    "missing_information": [
+      "actual funding opportunity",
+      "eligibility",
+      "application method",
+      "evidence of scale"
+    ],
+    "questions": [
+      "Is there an existing relationship?",
+      "Which mobility outcome is the focus?",
+      "What outcome evidence is already available?"
+    ],
+    "reason": "The CEO letter signals priorities. It is not an open call. Do not turn the planned RCT into achieved impact.",
+    "funding_amount_usd": null,
+    "individual_award_amount_usd": null,
+    "workflow_status": "discovered",
+    "owner": null,
+    "follow_up_date": null,
+    "checked_on": "2026-12-30",
+    "visibility": "public",
+    "decision_is_proposed": true
+  },
+  {
+    "id": "O05",
+    "title": "San Francisco Foundation Community Tech Fund",
+    "track": "AI for Housing Justice 2026",
+    "kind": "award_announcement",
+    "source_ids": [
+      "SFF-AWARD",
+      "SFF-CALL"
+    ],
+    "classification": "closed_round",
+    "applicant_type": "eligible nonprofit or fiscally sponsored project",
+    "application_access": "historical staged call",
+    "deadline": "2026-06-14",
+    "deadline_precision": "date_only",
+    "eligibility": "historical call targeted Bay Area nonprofit housing work; current entity not assessed",
+    "fit": "weak unless a genuine housing partner and scope exist",
+    "project_ids": [
+      "TB",
+      "DJ"
+    ],
+    "evidence_ids": [
+      "K1",
+      "K12"
+    ],
+    "effort": "expired; do not draft",
+    "recommendation": "monitor",
+    "next_action": "Track future rounds and distinguish the existing award from a new call. Do not reframe criminal justice work as housing without substantiation.",
+    "missing_information": [
+      "new round",
+      "housing partner",
+      "applicant status",
+      "actual future scope"
+    ],
+    "questions": [
+      "Is there a real housing-focused partner with a relevant project?",
+      "Should we watch future Community Tech Fund calls?",
+      "Is the current project better matched elsewhere?"
+    ],
+    "reason": "Initial 2026 proposal due June 14, full proposal due August 21 for invited applicants. On Dec 9 SFF announced four existing awards totaling $800k. The $2.5m is the housing program commitment, not available award amount.",
+    "funding_amount_usd": null,
+    "individual_award_amount_usd": null,
+    "workflow_status": "discovered",
+    "owner": null,
+    "follow_up_date": null,
+    "checked_on": "2026-12-30",
+    "visibility": "public",
+    "decision_is_proposed": true,
+    "program_commitment": {
+      "amount_usd": 2500000,
+      "scope": "At least this much for AI for Housing Justice program; not an individual award",
+      "source_id": "SFF-AWARD"
+    },
+    "previous_round_awards": {
+      "amount_usd": 800000,
+      "number_of_projects": 4,
+      "source_id": "SFF-AWARD"
+    },
+    "historical_full_proposal_due": "2026-08-21"
+  },
+  {
+    "id": "O06",
+    "title": "Recoding America Fund",
+    "track": "Strategic grantmaking",
+    "kind": "grant",
+    "source_ids": [
+      "F"
+    ],
+    "classification": "invitation_or_contact",
+    "applicant_type": "entity to confirm",
+    "application_access": "primarily invitation; introductions welcome",
+    "deadline": null,
+    "deadline_precision": "unknown",
+    "eligibility": "entity and invitation unverified",
+    "fit": "promising if public agency workflow transfers",
+    "project_ids": [
+      "DJ"
+    ],
+    "evidence_ids": [
+      "K10",
+      "K12",
+      "K13b",
+      "K32",
+      "K33"
+    ],
+    "effort": "low for initial introduction; full proposal unknown",
+    "recommendation": "explore_contact",
+    "next_action": "Check whether the team has a relationship; prepare a narrowly scoped internal introduction brief.",
+    "missing_information": [
+      "applicant entity",
+      "partner permission",
+      "specific transferable workflow",
+      "scope and budget",
+      "overlapping funding"
+    ],
+    "questions": [
+      "What part of the notification workflow could other public agencies reuse?",
+      "Which applicant and partner can we name, and do we have a funder relationship?",
+      "Which next activity would require new funding beyond existing support?"
+    ],
+    "reason": "The general grantmaking page describes rolling and mostly invitation-led work. No matching public call confirmed.",
+    "funding_amount_usd": null,
+    "individual_award_amount_usd": null,
+    "workflow_status": "discovered",
+    "owner": null,
+    "follow_up_date": null,
+    "checked_on": "2026-12-30",
+    "visibility": "public",
+    "decision_is_proposed": true,
+    "sample_internal_intro": "Paper Prisons studies the gap between eligibility for relief and actual receipt [K10]. A small Santa Clara notification pre-pilot found that 42% of 50 non-bouncing emails received a reply [K13b]. We would like to explore a repeatable approach to notification and follow-up that other public agencies could adapt. [Confirm applicant, partner permission, specific scope, overlap and costs before sharing externally.]"
+  },
+  {
+    "id": "O07",
+    "title": "Public Benefit Innovation Fund",
+    "track": "Spring 2026",
+    "kind": "grant",
+    "source_ids": [
+      "B",
+      "Y"
+    ],
+    "classification": "closed_round",
+    "applicant_type": "researcher, nonprofit, academic lab or other eligible applicant",
+    "application_access": "historical open call",
+    "deadline": "2026-05-15",
+    "deadline_precision": "date_only",
+    "eligibility": "historical categories; specific new applicant unknown",
+    "fit": "potential social service delivery fit; justice scope uncertain",
+    "project_ids": [
+      "DJ",
+      "TB"
+    ],
+    "evidence_ids": [
+      "K12",
+      "K1"
+    ],
+    "effort": "expired; monitor",
+    "recommendation": "monitor",
+    "next_action": "Look for a future call and clarify whether record-clearance notification is within scope.",
+    "missing_information": [
+      "new round",
+      "eligibility",
+      "justice scope",
+      "current requirements"
+    ],
+    "questions": [
+      "Is monitoring this fund worthwhile?",
+      "Which public service delivery project would be most relevant?",
+      "Is there an appropriate applicant organization?"
+    ],
+    "reason": "Old page may still say open; the dated Spring 2026 window has passed. No confirmed new round.",
+    "funding_amount_usd": null,
+    "individual_award_amount_usd": null,
+    "workflow_status": "discovered",
+    "owner": null,
+    "follow_up_date": null,
+    "checked_on": "2026-12-30",
+    "visibility": "public",
+    "decision_is_proposed": true
+  }
+]

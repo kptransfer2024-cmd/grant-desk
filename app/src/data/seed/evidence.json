@@ -1,0 +1,375 @@
+[
+  {
+    "id": "K1",
+    "project_id": "TB",
+    "title": "Institutional model",
+    "claim": "Chien and Chris Wiggins describe a pathway for technologists to contribute public service over time. Legal pro bono offers a model for integrating training, staff coordination and institutional support.",
+    "limitations": "Fund the coordination required to sustain placements. No claims about placements completed.",
+    "source_ids": [
+      "T",
+      "L"
+    ],
+    "tags": [
+      "Tech Bono",
+      "Institutional model"
+    ],
+    "kind": "finding",
+    "visibility": "public",
+    "verification": "verified_public",
+    "reuse_status": "citable_public",
+    "checked_on": "2026-12-30"
+  },
+  {
+    "id": "K2",
+    "project_id": "TB",
+    "title": "Training platform",
+    "claim": "Berkeley Law lists Chien’s Spring 2027 LAW 276.44, Tech Bono: AI, Changemaking, and Legal Problem-Solving at Scale.",
+    "limitations": "A course listing supports feasibility. It does not establish CDSS adoption or outcomes.",
+    "source_ids": [
+      "C"
+    ],
+    "tags": [
+      "Tech Bono",
+      "Training platform"
+    ],
+    "kind": "planned",
+    "visibility": "public",
+    "verification": "verified_public",
+    "reuse_status": "reference",
+    "checked_on": "2026-12-30"
+  },
+  {
+    "id": "K3",
+    "project_id": "TB",
+    "title": "External example",
+    "claim": "hackNY describes pairing technologists with beneficiary organizations for focused research sprints with documentation for future cohorts.",
+    "limitations": "A comparison for designing handoffs. Do not imply a Berkeley partnership.",
+    "source_ids": [
+      "NY"
+    ],
+    "tags": [
+      "Tech Bono",
+      "External example"
+    ],
+    "kind": "external_example",
+    "visibility": "public",
+    "verification": "verified_public",
+    "reuse_status": "reference",
+    "checked_on": "2026-12-30"
+  },
+  {
+    "id": "K10",
+    "project_id": "PP",
+    "title": "Second Chance Gap",
+    "claim": "The initiative measures the gap between people eligible for relief and people who receive it. State studies, analysis scripts and public tools support this research.",
+    "limitations": "Separate eligibility, relief delivered, awareness, service uptake and long-term outcomes.",
+    "source_ids": [
+      "P"
+    ],
+    "tags": [
+      "Paper Prisons",
+      "Second Chance Gap"
+    ],
+    "kind": "finding",
+    "visibility": "public",
+    "verification": "verified_public",
+    "reuse_status": "citable_public",
+    "checked_on": "2026-12-30"
+  },
+  {
+    "id": "K11",
+    "project_id": "PP",
+    "title": "Community engagement",
+    "claim": "The initiative describes empathy hackathons with nonprofit and community participants to develop tools and highlight barriers after sentences.",
+    "limitations": "Useful evidence of a service model. Verify partners for any new commitment.",
+    "source_ids": [
+      "P"
+    ],
+    "tags": [
+      "Paper Prisons",
+      "Community engagement"
+    ],
+    "kind": "finding",
+    "visibility": "public",
+    "verification": "verified_public",
+    "reuse_status": "citable_public",
+    "checked_on": "2026-12-30"
+  },
+  {
+    "id": "K12",
+    "project_id": "DJ",
+    "title": "Public service delivery",
+    "claim": "In fall 2025 Paper Prisons team members worked with the Santa Clara County Public Defender’s Office on informing people of record clearance. The pre-pilot offered help with employer letters, broader records or questions.",
+    "limitations": "Notification addressed an information gap after clearance. Confirm any future partner role.",
+    "source_ids": [
+      "J"
+    ],
+    "tags": [
+      "Digital Juneteenth",
+      "Public service delivery"
+    ],
+    "kind": "finding",
+    "visibility": "public",
+    "verification": "verified_public",
+    "reuse_status": "citable_public",
+    "checked_on": "2026-12-30"
+  },
+  {
+    "id": "K15",
+    "project_id": "RJA",
+    "title": "Current data product",
+    "claim": "Paper Prisons provides a public RJA data tool. The archival v1 covered 2010–2021. The v2 refresh spans 1990–2023.",
+    "limitations": "Coverage dates describe source records. Verify county, charge, period and missingness for each use.",
+    "source_ids": [
+      "V"
+    ],
+    "tags": [
+      "RJA",
+      "Current data product"
+    ],
+    "kind": "finding",
+    "visibility": "public",
+    "verification": "verified_public",
+    "reuse_status": "citable_public",
+    "checked_on": "2026-12-30"
+  },
+  {
+    "id": "K16",
+    "project_id": "RJA",
+    "title": "Data quality warning",
+    "claim": "The tool describes a June 2026 notice of missing Los Angeles court updates. The effect on racial comparisons is uncertain and statewide results may also be affected.",
+    "limitations": "Preserve this warning with any LA example. Recheck the live notice before use. Missing results cannot establish absence of disparity.",
+    "source_ids": [
+      "V"
+    ],
+    "tags": [
+      "RJA",
+      "Data quality warning"
+    ],
+    "kind": "finding",
+    "visibility": "public",
+    "verification": "verified_public",
+    "reuse_status": "citable_public",
+    "checked_on": "2026-12-30"
+  },
+  {
+    "id": "K13a",
+    "project_id": "DJ",
+    "title": "Pre-pilot sample",
+    "claim": "The selected pre-pilot covered 63 people. Fifty emails did not bounce.",
+    "limitations": "Small selected sample. Do not treat it as representative.",
+    "source_ids": [
+      "J"
+    ],
+    "tags": [
+      "pilot",
+      "measurement",
+      "sample"
+    ],
+    "kind": "pilot",
+    "visibility": "public",
+    "verification": "verified_public",
+    "reuse_status": "citable_public",
+    "checked_on": "2026-12-30"
+  },
+  {
+    "id": "K13b",
+    "project_id": "DJ",
+    "title": "Email replies",
+    "claim": "42% of the 50 non-bouncing emails received a response.",
+    "limitations": "Descriptive engagement metric, not causal evidence or an employment outcome. Denominator is 50, not 63.",
+    "source_ids": [
+      "J"
+    ],
+    "tags": [
+      "pilot",
+      "notification",
+      "engagement"
+    ],
+    "kind": "pilot",
+    "visibility": "public",
+    "verification": "verified_public",
+    "reuse_status": "citable_public",
+    "checked_on": "2026-12-30"
+  },
+  {
+    "id": "K13c",
+    "project_id": "DJ",
+    "title": "Follow-up service requests",
+    "claim": "57% of responding recipients requested one of the three additional services.",
+    "limitations": "Share of respondents; do not use all 63 participants or all 50 received emails as denominator.",
+    "source_ids": [
+      "J"
+    ],
+    "tags": [
+      "pilot",
+      "service delivery",
+      "follow-up"
+    ],
+    "kind": "pilot",
+    "visibility": "public",
+    "verification": "verified_public",
+    "reuse_status": "citable_public",
+    "checked_on": "2026-12-30"
+  },
+  {
+    "id": "K23",
+    "project_id": "RJA",
+    "title": "Public media coverage",
+    "claim": "Chien highlighted a PBS San Diego report connecting racial disparity to lived experience and acknowledged the RJA technical team.",
+    "limitations": "Public communication evidence, not an evaluation of case outcomes.",
+    "source_ids": [
+      "R"
+    ],
+    "tags": [
+      "social media",
+      "racial justice"
+    ],
+    "kind": "communication",
+    "visibility": "public",
+    "verification": "verified_public",
+    "reuse_status": "reference",
+    "checked_on": "2026-12-30"
+  },
+  {
+    "id": "K24",
+    "project_id": "PP",
+    "title": "Storytelling and records",
+    "claim": "Chien pointed readers to the Paper Prisons Diary as a way to elevate experiences of people facing barriers related to criminal records.",
+    "limitations": "Do not collect or republish identifiable stories in the demo.",
+    "source_ids": [
+      "D"
+    ],
+    "tags": [
+      "social media",
+      "storytelling"
+    ],
+    "kind": "communication",
+    "visibility": "public",
+    "verification": "verified_public",
+    "reuse_status": "reference",
+    "checked_on": "2026-12-30"
+  },
+  {
+    "id": "K32",
+    "project_id": "DJ",
+    "title": "Santa Clara collaboration",
+    "claim": "A January 2026 project update describes the partnership, notification and follow-up services, and plans for longer-term evaluation.",
+    "limitations": "Historical public acknowledgement does not establish any new commitment or permission to use data.",
+    "source_ids": [
+      "DJ-NEWS",
+      "DJ-POST"
+    ],
+    "tags": [
+      "partner",
+      "notification",
+      "research"
+    ],
+    "kind": "communication",
+    "visibility": "public",
+    "verification": "verified_public",
+    "reuse_status": "citable_public",
+    "checked_on": "2026-12-30"
+  },
+  {
+    "id": "K33",
+    "project_id": "DJ",
+    "title": "Planned evaluation scale",
+    "claim": "A Fall 2026 Berkeley URAP description outlines a two-stage RCT of approximately 38,000 people: 8,000 for optimization and about 30,000 for impact evaluation.",
+    "limitations": "Planned enrollment, not achieved sample size. Confirm current study phase before any external draft.",
+    "source_ids": [
+      "RCT"
+    ],
+    "tags": [
+      "research",
+      "RCT",
+      "scale"
+    ],
+    "kind": "planned",
+    "visibility": "public",
+    "verification": "verified_public",
+    "reuse_status": "reference",
+    "checked_on": "2026-12-30"
+  },
+  {
+    "id": "K34",
+    "project_id": "DJ",
+    "title": "Planned outcome measures",
+    "claim": "The same URAP description proposes 24 months of follow-up using administrative records to evaluate employment, quarterly earnings and recidivism.",
+    "limitations": "Research objectives only. No measured effects or access to confidential records implied.",
+    "source_ids": [
+      "RCT"
+    ],
+    "tags": [
+      "research",
+      "measurement",
+      "economic mobility"
+    ],
+    "kind": "planned",
+    "visibility": "public",
+    "verification": "verified_public",
+    "reuse_status": "reference",
+    "checked_on": "2026-12-30"
+  },
+  {
+    "id": "K35",
+    "project_id": "DJ",
+    "title": "Publicly named partners and funding acknowledgement",
+    "claim": "The public project update identifies Santa Clara County Public Defender’s Office as a collaborator and acknowledges the Clean Slate Initiative.",
+    "limitations": "Do not infer award amount, cost-sharing, a grant period or new partner permission.",
+    "source_ids": [
+      "DJ-NEWS",
+      "DJ-POST"
+    ],
+    "tags": [
+      "partner",
+      "funding",
+      "acknowledgement"
+    ],
+    "kind": "communication",
+    "visibility": "public",
+    "verification": "verified_public",
+    "reuse_status": "reference",
+    "checked_on": "2026-12-30"
+  },
+  {
+    "id": "K36",
+    "project_id": "RJA",
+    "title": "Interdisciplinary justice work",
+    "claim": "Berkeley Law’s article describes PPI data tools and the Criminal Law & Justice Center’s practitioner and student work.",
+    "limitations": "Do not infer a new formal collaboration agreement or deployment of a direct-to-consumer assistant.",
+    "source_ids": [
+      "LAW-RJA"
+    ],
+    "tags": [
+      "partner",
+      "access to justice",
+      "data"
+    ],
+    "kind": "finding",
+    "visibility": "public",
+    "verification": "verified_public",
+    "reuse_status": "citable_public",
+    "checked_on": "2026-12-30"
+  },
+  {
+    "id": "K37",
+    "project_id": "TB",
+    "title": "Experiential education",
+    "claim": "Berkeley Law describes a planned spring Tech Bono course connecting technology with hands-on access-to-justice work.",
+    "limitations": "Course announcement only; no evidence of C104 adoption or measured student outcomes.",
+    "source_ids": [
+      "LAW-RJA",
+      "C"
+    ],
+    "tags": [
+      "education",
+      "service learning"
+    ],
+    "kind": "planned",
+    "visibility": "public",
+    "verification": "verified_public",
+    "reuse_status": "reference",
+    "checked_on": "2026-12-30"
+  }
+]

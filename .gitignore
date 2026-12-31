@@ -1,0 +1,17 @@
+# Private planning package and historical material: never commit
+/GrantDesk-Handoff/
+local_only/
+private/
+exports/
+*.zip
+
+# Secrets
+.env
+.env.*
+
+# Build output and dependencies
+node_modules/
+dist/
+test-results/
+playwright-report/
+*.tsbuildinfo
